@@ -1,5 +1,4 @@
 CENTRO DE SALUD VILLA DEL NORTE
 === PACIENTES REGISTRADOS ===
 
-PAC001 | Ana Torres | Edad: 28 | DNI: ****5836
-PAC002 | Luis Ramirez | Edad: 41 | DNI: ****1427
+PAC001 | Gerrard Antón | Edad: 17 | DNI: ****5364
