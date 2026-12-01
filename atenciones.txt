@@ -1,0 +1,5 @@
+CENTRO DE SALUD VILLA DEL NORTE
+=== ATENCIONES REGISTRADAS ===
+
+ATE001 | Paciente: PAC001 | Medicina general | Fecha: 2026-11-30 | Control general y orientacion sobre cuidados preventivos.
+ATE002 | Paciente: PAC002 | Obstetricia | Fecha: 2026-11-28 | Consulta de control y seguimiento.

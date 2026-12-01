@@ -1,0 +1,68 @@
+{
+    "pacientes": [
+        {
+            "codigo": "PAC001",
+            "nombres": "Ana",
+            "apellidos": "Torres",
+            "edad": 28,
+            "dni_hash": "fe00ccccd069ebd4663bef3c0e96bb564f12634a67cb9db79d2aaa6ee693e399",
+            "dni_mascara": "****5836",
+            "atenciones": [
+                "ATE001"
+            ]
+        },
+        {
+            "codigo": "PAC002",
+            "nombres": "Luis",
+            "apellidos": "Ramirez",
+            "edad": 41,
+            "dni_hash": "75619140ffc06bc6a7acd69f9470df0baf95a553526928f2e2cb0f17c2e646f7",
+            "dni_mascara": "****1427",
+            "atenciones": [
+                "ATE002"
+            ]
+        }
+    ],
+    "citas": [
+        {
+            "codigo": "CIT001",
+            "paciente_codigo": "PAC001",
+            "especialidad": "Medicina general",
+            "fecha": "02/12/2026",
+            "hora": "09:00",
+            "estado": "Programada"
+        },
+        {
+            "codigo": "CIT002",
+            "paciente_codigo": "PAC002",
+            "especialidad": "Obstetricia",
+            "fecha": "03/12/2026",
+            "hora": "10:30",
+            "estado": "Programada"
+        },
+        {
+            "codigo": "CIT003",
+            "paciente_codigo": "PAC001",
+            "especialidad": "Topico",
+            "fecha": "01/12/2026",
+            "hora": "08:30",
+            "estado": "Atendida"
+        }
+    ],
+    "atenciones": [
+        {
+            "codigo": "ATE001",
+            "paciente_codigo": "PAC001",
+            "especialidad": "Medicina general",
+            "fecha": "2026-11-30",
+            "descripcion": "Control general y orientacion sobre cuidados preventivos."
+        },
+        {
+            "codigo": "ATE002",
+            "paciente_codigo": "PAC002",
+            "especialidad": "Obstetricia",
+            "fecha": "2026-11-28",
+            "descripcion": "Consulta de control y seguimiento."
+        }
+    ]
+}

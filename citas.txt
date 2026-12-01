@@ -1,0 +1,6 @@
+CENTRO DE SALUD VILLA DEL NORTE
+=== CITAS REGISTRADAS ===
+
+CIT001 | Paciente: PAC001 | Medicina general | 02/12/2026 09:00 | Programada
+CIT002 | Paciente: PAC002 | Obstetricia | 03/12/2026 10:30 | Programada
+CIT003 | Paciente: PAC001 | Topico | 01/12/2026 08:30 | Atendida
